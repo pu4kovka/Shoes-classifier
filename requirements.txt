@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+PIL
+torch
+torchvision
+matplotlib
+numpy
+sklearn
+seaborn
